@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-creative-cook-mayport-demo.up.railway.app/sitemap.xml

@@ -1,0 +1,60 @@
+{
+ "slug": "the-creative-cook-mayport",
+ "biz": "The Creative Cook",
+ "detail_name": "The Creative Cook",
+ "matched_name": "The Creative Cook",
+ "matched_addr": "2198 Mayport Rd, Jacksonville, FL 32233",
+ "fid": "0x88e44fa244652781:0x91f3c94744f34cf7",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-24T16:33:45-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVn1t_XNJIYr399Ai5XYBCQpQdkrjDK-OFopS2ii8IqrKa2BhH7wJpqSi0HPdbFPRMS7QRiP1gQhOZ8DCkY4jG3ibgg_FtaClRpwu3b7bNRRyIeANutAwIActszUPRIryZX92zEJbJvYY=w900-h675-p-k-no",
+   "bytes": 142192,
+   "w": 680,
+   "h": 510,
+   "sha256": "456d1c12502f8d8c",
+   "alt": "Storefront sign for The Creative Cook \u2014 butcher shoppe, chef's table, boutique grocery"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDWb3FdeG4IwynZewyr8dQnBg1O3nOryIbuZmQNjoLNuBJekdOAKkgUCu0YUp158akUo4ibnX1JLwxx2EiwULy5flyxV6Bn4qe5PCGz35fdltKlFSaoKClQLoINNz1QWdr4kqCFWNMbsU=w900-h675-p-k-no",
+   "bytes": 145859,
+   "w": 900,
+   "h": 675,
+   "sha256": "8bcc562d0c8f3047",
+   "alt": "Inside the shop: wood display islands stacked with jars of honey, jams and spreads, coolers along the glass"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhsyvtJRUWqwDELq8LBtGKqF4BjsMGdcZ2v79WszfyBN-NHvtEARXIbyJAEoQ9Fu1fjfp09CD9u8hSXTbzWWjcfRSxJfF3VYT8AX9V3ghUd3ZzOSry_qkrYUdKNP7b4U_JuIBiMQNzPECs=w900-h675-p-k-no",
+   "bytes": 146860,
+   "w": 900,
+   "h": 675,
+   "sha256": "07f53ef6a7cbd954",
+   "alt": "The staffed butcher counter \u2014 refrigerated cases of fresh cuts behind the glass"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyJaDR6RnoTFNIVajQUpP1qswIzMkJtEmycksDah6M1v19rx9zfJsJmPiD6-uhwzXT0dAbHjN4GLhWq12-sdcGc3aUP8v7f6Wk52jCPWI2b54QMlrYcgaJmZ5v3RUJsyEsKZLfJwrcMCfN=w900-h675-p-k-no",
+   "bytes": 140291,
+   "w": 900,
+   "h": 675,
+   "sha256": "96ac3dd9364aca3a",
+   "alt": "The meat case: chops, sausages and steaks wrapped and ready"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJSMO6ZOr8ZpcQiFKKPtuG5-BSBwyCFuKXSAWfnds76h4_ttIP6U9v1guZPmMS4GFQTsPBoMn74EztirHwAzRht-B4X4uHP8B-0_d9Oml5IOzAyG1ho-3YS058B-s27Uptz3t_HSB0OJM=w900-h675-p-k-no",
+   "bytes": 122844,
+   "w": 900,
+   "h": 675,
+   "sha256": "f3f5517e7f84057b",
+   "alt": "The old country-store building on Mayport Road, seen from the parking lot"
+  }
+ ],
+ "photos_available_on_listing": 10,
+ "note": "photos 1/2/4 recompressed to <=150KB at harvest dir 2026-12-24 (inject cap); order: strongest four first per 2026-12-24 vision review (no wrong-business signage)"
+}
